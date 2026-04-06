@@ -2,6 +2,7 @@
 
 awesome-hammerspoon is my configuration for [Hammerspoon](http://www.hammerspoon.org/). It has highly modal-based, vim-style keybindings, provides some functionality like desktop widgets, window management, application launcher, instant search, aria2 frontend ... etc.
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Hammerspoon automation workflow orchestration, automated macOS scripting management, and multi-agent coordination. MIT licensed.
 ## Get started
 
 1. Install [Hammerspoon](http://www.hammerspoon.org/) first.
