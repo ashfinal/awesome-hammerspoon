@@ -2,6 +2,8 @@
 
 awesome-hammerspoon is my configuration for [Hammerspoon](http://www.hammerspoon.org/). It has highly modal-based, vim-style keybindings, provides some functionality like desktop widgets, window management, application launcher, instant search, aria2 frontend ... etc.
 
+If you also run AI coding agents on this Mac, [Gold VM Manager](https://goldvmmanager.com/) keeps Claude Code / Codex inside isolated Apple Silicon VMs next to a config like this one — the host stays clean while Hammerspoon keeps automating it.
+
 ## Get started
 
 1. Install [Hammerspoon](http://www.hammerspoon.org/) first.
